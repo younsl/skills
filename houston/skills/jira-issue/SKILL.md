@@ -48,7 +48,8 @@ SP 1 equals one 8-hour workday. Use the SP the request names; otherwise estimate
 - Body sections, in order, as literal bracket headers: `[문제점 & 작업배경]`, `[작업 후 기대효과]`, `[작업 내용]`, `[결과]`
 - `[결과]` stays empty at creation; fill it only when asked or when closing, from the actual MR, commits, or measurements
 - Each section: single-level bullets, short sentences; no nested bullets
-- Concise by default: at most 3 bullets per section and one fact per bullet; upstream changelog items, per-fix effects, and verification command lists are summarized in one bullet or left to the MR
+- Concise by default: at most 3 bullets per section, each one short sentence on one topic; upstream changelog items and per-fix effects collapse to a category summary (`watcher, 재시도 결함 수정 누적`), never an enumerated list, with the full list left to the MR; verification reads `검증 통과` without naming each command
+- Shrink requests (`N%로 축소`) measure the original and rewritten body in characters and report both
 - Comments follow the same single-level bullets, and bold text never wraps a code span (both render as raw text in comments)
 - Source material: the request text, current diff, MR, or pasted text; never invent numbers
 - Title and body prose follow writing-style, and never contain github.com URLs in title or body
